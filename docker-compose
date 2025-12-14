@@ -1,0 +1,12 @@
+version: '3.8'  # Use the appropriate version for your needs
+
+services:
+  # Node.js application
+  backend-express:
+    image: "shahidop/jenkins-express:latest"  # Use the custom image built for the Express app
+    container_name: jenkins-express-app  # Custom name for the container
+    ports:
+      - "5000:3000"  # Expose port 3000 on the host to port 3000 on the container
+    
+    
+  
